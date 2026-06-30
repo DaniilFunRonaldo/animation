@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+:root{
+    --index: calc(1vh + 1vw);
+}
+header{
+    color: white;
+    height: 100vh;
+}
+.nav{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2vh 5vw;
+}
+.nav-item{
+    transition: 0.75s;
+}
+.nav-item:hover{
+    transform: scale(1.2);
+    transition: 1s;
+    color: rgb(53, 158, 207);
+}
+.logo-img{
+    width: 3vw;
+    border-radius: calc(var(--index) * 2);
+}
+.logo{
+    margin-right: 15vw;
+    transition: 0.75s;  
+}
+.logo:hover {
+    animation-name: rotate;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+.YT{
+    text-decoration: none;
+    color: white;
+}
+.YT:hover{
+    color: rgb(53, 158, 207);
+}
+.pet-container{
+    width:  400px;
+    height: 400px;
+    margin-top: 30vh;
+    animation-name: levitation;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.pet{
+    clip-path: circle(50% at 50% 50%);
+    width:  300px;
+    height: 300px;
+    background-color: rgb(255, 155, 40);
+}
+.pet-eyes{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 150px;
+    height: 150px;
+}
+.pet-eye{
+    clip-path: circle(50% at 50% 50%);
+    width:  50px;
+    height: 50px;
+    background-color: aliceblue;
+    animation-name: blink;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.wink{
+    animation-name: blink;
+    animation-duration: s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.pet-shadow{
+    width: 300px;
+    height: 200px;
+    clip-path: ellipse(50% 19% at 50% 50%);
+    background-color: rgb(121, 121, 121);
+    position: relative;
+    top: -100px;
+    animation-name: shadow;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+
+
+
+
+@keyframes rotate{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(1200000deg);
+    }
+}
+@keyframes levitation{
+    0%{
+        transform: translateY(-50px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+@keyframes shadow{
+    0%{
+        transform: scaleX(1.25);
+    }
+    100%{
+        transform: scaleX(-50px);
+    }
+}
+@keyframes blink{
+    0%{
+        transform: scaleY(1);
+    }
+    100%{
+        transform: scaleY(0);
+    }
+}
